@@ -1,0 +1,84 @@
+[
+  {
+    "id": "v001",
+    "patient_id": "p002",
+    "date": "2026-01-15",
+    "reason_for_visit": "Annual physical examination",
+    "symptoms": "No acute complaints. Routine wellness visit.",
+    "medications": "Lisinopril 10mg daily for hypertension",
+    "allergies": "Penicillin (rash)",
+    "summary": "Patient presents for annual physical. No acute complaints. Currently managed on Lisinopril 10mg for hypertension. Known penicillin allergy. Vitals within normal limits at last visit. Screening labs ordered.",
+    "triage_level": "routine",
+    "triage_reason": "Scheduled wellness visit with no acute complaints reported.",
+    "red_flags": [
+      "Penicillin allergy on record \u2014 avoid all penicillin-class antibiotics."
+    ],
+    "created_at": "2026-01-15T10:45:00"
+  },
+  {
+    "id": "v002",
+    "patient_id": "p002",
+    "date": "2026-03-20",
+    "reason_for_visit": "Seasonal allergies",
+    "symptoms": "Nasal congestion, sneezing, itchy eyes for 2 weeks. Worsening with outdoor exposure.",
+    "medications": "Lisinopril 10mg daily, started OTC Loratadine 10mg two days ago",
+    "allergies": "Penicillin (rash)",
+    "summary": "Patient presents with 2-week history of seasonal allergic rhinitis symptoms including nasal congestion, sneezing, and ocular pruritus. Currently on Lisinopril for hypertension and recently initiated Loratadine OTC. Penicillin allergy on record. Symptoms consistent with seasonal allergic response.",
+    "triage_level": "routine",
+    "triage_reason": "Symptoms consistent with seasonal allergies, non-severe, and self-managing with OTC medication.",
+    "red_flags": [
+      "Penicillin allergy on record \u2014 avoid all penicillin-class antibiotics."
+    ],
+    "created_at": "2026-03-20T14:20:00"
+  },
+  {
+    "id": "v003",
+    "patient_id": "p003",
+    "date": "2025-11-10",
+    "reason_for_visit": "Hypertension follow-up",
+    "symptoms": "Occasional headaches in the morning. Blood pressure readings at home averaging 145/90.",
+    "medications": "Amlodipine 5mg daily, Metoprolol 25mg twice daily",
+    "allergies": "Sulfa drugs (Stevens-Johnson syndrome history)",
+    "summary": "Patient presents for hypertension management follow-up. Reports morning headaches and home BP readings averaging 145/90. Currently on Amlodipine 5mg and Metoprolol 25mg BID. Critical allergy: Sulfa drugs with history of Stevens-Johnson syndrome. Medication adjustment and 24-hour BP monitoring discussed.",
+    "triage_level": "urgent",
+    "triage_reason": "Persistently elevated home BP readings with associated morning headaches suggest suboptimal blood pressure control requiring prompt evaluation.",
+    "red_flags": [
+      "CRITICAL ALLERGY: Sulfa drugs \u2014 history of Stevens-Johnson syndrome. Do NOT prescribe any sulfonamide medications.",
+      "Home BP averaging 145/90 despite current dual antihypertensive therapy \u2014 medication adjustment likely needed."
+    ],
+    "created_at": "2025-11-10T11:00:00"
+  },
+  {
+    "id": "v004",
+    "patient_id": "p001",
+    "date": "2026-06-11",
+    "reason_for_visit": "Severe headache",
+    "symptoms": "Severe headache for 5 days, not relieved by pain medication. No associated fever, nausea, or vision changes reported.",
+    "medications": "Advil once daily",
+    "allergies": "No known allergies",
+    "summary": "Patient presents with a 5-day history of severe headache unresponsive to over-the-counter pain medication (Advil). Denies associated symptoms including fever, nausea, and vision changes. Currently taking Advil once daily. No known drug allergies reported.",
+    "triage_level": "urgent",
+    "triage_reason": "Severe headache persisting for 5 days and unresponsive to OTC analgesics warrants prompt evaluation to rule out secondary causes.",
+    "red_flags": [
+      "Headache severity rated severe, lasting 5 days with no response to Advil \u2014 secondary headache causes including hypertension, sinusitis, or intracranial pathology should be ruled out.",
+      "Prolonged NSAID use (Advil daily for 5+ days) \u2014 assess for medication-overuse headache."
+    ],
+    "created_at": "2026-06-11T13:20:25.018830"
+  },
+  {
+    "id": "v005",
+    "patient_id": "p002",
+    "date": "2026-07-10",
+    "reason_for_visit": "Knee pain",
+    "symptoms": "One week of knee pain, worse with stair climbing, 6/10 severity",
+    "medications": "Lisinopril 10 mg daily, Advil started a few days ago",
+    "allergies": "Penicillin (causes rash)",
+    "summary": "Patient presents with one week of knee pain that worsens with stair climbing, rated 6/10 in severity. Patient is currently managing symptoms with over-the-counter Advil and is on Lisinopril 10 mg daily for hypertension management. Known penicillin allergy causing rash.",
+    "triage_level": "routine",
+    "triage_reason": "Subacute knee pain with moderate severity and no acute red flags does not require urgent evaluation.",
+    "red_flags": [
+      "Penicillin allergy on file"
+    ],
+    "created_at": "2026-07-10T18:36:14.241943"
+  }
+]

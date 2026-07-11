@@ -1,0 +1,26 @@
+[
+  {
+    "id": "p001",
+    "name": "Maria Garcia",
+    "dob": "1974-03-15",
+    "insurance": "BlueCross BlueShield",
+    "phone": "555-201-4832",
+    "created_at": "2024-01-10T09:00:00"
+  },
+  {
+    "id": "p002",
+    "name": "James Wilson",
+    "dob": "1992-07-22",
+    "insurance": "Aetna",
+    "phone": "555-387-9021",
+    "created_at": "2023-06-05T14:30:00"
+  },
+  {
+    "id": "p003",
+    "name": "Robert Chen",
+    "dob": "1965-11-08",
+    "insurance": "UnitedHealth",
+    "phone": "555-492-7734",
+    "created_at": "2022-03-18T10:15:00"
+  }
+]

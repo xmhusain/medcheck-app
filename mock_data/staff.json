@@ -1,0 +1,18 @@
+[
+  {
+    "id": "s001",
+    "username": "dr.patel",
+    "password": "clinic123",
+    "name": "Dr. Priya Patel",
+    "role": "Physician",
+    "specialty": "Primary Care"
+  },
+  {
+    "id": "s002",
+    "username": "nurse.kim",
+    "password": "clinic123",
+    "name": "Kim Rodriguez",
+    "role": "Registered Nurse",
+    "specialty": "General"
+  }
+]

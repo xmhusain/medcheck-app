@@ -1,0 +1,28 @@
+[
+  {
+    "id": "a001",
+    "patient_id": "p001",
+    "provider": "Dr. Priya Patel",
+    "type": "Urgent Care",
+    "time": "09:00",
+    "status": "checked_in",
+    "checked_in_at": "2026-06-11T13:18:35.798333"
+  },
+  {
+    "id": "a002",
+    "patient_id": "p002",
+    "provider": "Dr. Priya Patel",
+    "type": "Primary Care Follow-Up",
+    "time": "10:30",
+    "status": "checked_in",
+    "checked_in_at": "2026-07-11T09:35:11.941960"
+  },
+  {
+    "id": "a003",
+    "patient_id": "p003",
+    "provider": "Dr. Priya Patel",
+    "type": "Primary Care",
+    "time": "11:00",
+    "status": "pending"
+  }
+]
